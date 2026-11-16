@@ -1,0 +1,17 @@
+from empire.server.core.module_context import ModuleContext
+from empire.server.core.module_models import ModuleResult
+
+
+class Module:
+    @staticmethod
+    def generate(context: ModuleContext) -> ModuleResult:
+        params_dict = {
+            "Architecture": context.params["Architecture"],
+            "All": "1" if context.params.get("All") else "0",
+        }
+
+        return context.main_menu.modulesv2.generate_script_bof(
+            module=context.module,
+            params=params_dict,
+            obfuscate=context.obfuscate,
+        )
