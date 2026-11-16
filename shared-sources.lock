@@ -1,3 +1,4 @@
 empire_pack_ci: 210adacd697dd2caaba7e3eb783c6d4e63f045c3
 files: {}
-roots: []
+roots:
+- bof/situational_awareness
