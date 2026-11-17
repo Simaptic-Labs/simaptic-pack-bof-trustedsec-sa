@@ -1,0 +1,79 @@
+# Upstream provenance for vendored sources under src/.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, and files that differ (empty = exact match).
+# See README.md for the generated "Sources and licenses" table.
+#
+# The vendored SA/ and common/ trees come from trustedsec/CS-Situational-Awareness-BOF
+# at commit bcd95c2d (2026-09-25). Every C/H file in both trees matches upstream
+# byte-for-byte; the 51 differs below are per-module Makefiles that have had
+# upstream's local "mkdir -p ../../../SA/<name> ; mv <name>*.o ../../../SA/<name>"
+# move step dropped, because the pack's top-level Makefile relocates outputs to
+# pack/module_source/bof/ directly.
+
+sources:
+  SA:
+    repo: https://github.com/trustedsec/CS-Situational-Awareness-BOF
+    commit: bcd95c2d095255995528b17a721e1cac3ec6d113
+    path: src/SA
+    license: GPL-2.0
+    author: TrustedSec
+    differs:
+      - adcs_enum/Makefile
+      - adcs_enum_com/Makefile
+      - adcs_enum_com2/Makefile
+      - adv_audit_policies/Makefile
+      - arp/Makefile
+      - cacls/Makefile
+      - driversigs/Makefile
+      - enumLocalSessions/Makefile
+      - enum_filter_driver/Makefile
+      - env/Makefile
+      - findLoadedModule/Makefile
+      - get-netsession/Makefile
+      - get_password_policy/Makefile
+      - ipconfig/Makefile
+      - ldapsearch/Makefile
+      - list_firewall_rules/Makefile
+      - listdns/Makefile
+      - listmods/Makefile
+      - locale/Makefile
+      - netgroup/Makefile
+      - netlocalgroup/Makefile
+      - netloggedon/Makefile
+      - netshares/Makefile
+      - netstat/Makefile
+      - nettime/Makefile
+      - netuptime/Makefile
+      - netuse/Makefile
+      - netuser/Makefile
+      - netuserenum/Makefile
+      - netview/Makefile
+      - nonpagedldapsearch/Makefile
+      - notepad/Makefile
+      - nslookup/Makefile
+      - probe/Makefile
+      - reg_query/Makefile
+      - resources/Makefile
+      - routeprint/Makefile
+      - sc_enum/Makefile
+      - sc_qc/Makefile
+      - sc_qdescription/Makefile
+      - sc_qfailure/Makefile
+      - sc_qtriggerinfo/Makefile
+      - sc_query/Makefile
+      - schtasksenum/Makefile
+      - schtasksquery/Makefile
+      - tasklist/Makefile
+      - uptime/Makefile
+      - vssenum/Makefile
+      - whoami/Makefile
+      - windowlist/Makefile
+      - wmi_query/Makefile
+
+  common:
+    repo: https://github.com/trustedsec/CS-Situational-Awareness-BOF
+    commit: bcd95c2d095255995528b17a721e1cac3ec6d113
+    path: src/common
+    license: GPL-2.0
+    author: TrustedSec
+    differs: []
