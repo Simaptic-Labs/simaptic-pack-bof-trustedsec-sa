@@ -5,6 +5,12 @@ All notable changes to `empire-pack-bof-trustedsec-sa` are documented here, in t
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.1]
+
+### Changed
+
+- Depends on the `csharp-core` pack (`>=1.1.0`), which ships the RunCOFF loader the .NET agent runs BOF tasks through.
+
 ## [1.0.0]
 
 ### Added
