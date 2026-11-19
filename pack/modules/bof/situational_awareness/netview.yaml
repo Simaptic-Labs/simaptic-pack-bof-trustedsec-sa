@@ -26,10 +26,14 @@ options:
     suggested_values:
       - x64
       - x86
+  - name: Domain
+    description: Domain to list computers in. Leave empty for the current domain.
+    required: false
+    value: ''
 bof:
   x86: bof/situational_awareness/netview/netview.x86.o
   x64: bof/situational_awareness/netview/netview.x64.o
   entry_point: ''
-  format_string: ''
+  format_string: Z
 script_path: ''
 script_end: ''

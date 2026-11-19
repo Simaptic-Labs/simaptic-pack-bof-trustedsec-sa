@@ -29,7 +29,7 @@ options:
       - x64
       - x86
   - name: Server
-    description: Computer to query for processes.
+    description: Computer to query for processes. Leave empty for the local machine.
     required: false
     value: ''
 bof:
@@ -39,3 +39,5 @@ bof:
   format_string: Z
 script_path: ''
 script_end: ''
+advanced:
+  custom_generate: true

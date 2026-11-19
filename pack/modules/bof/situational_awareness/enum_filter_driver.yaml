@@ -28,9 +28,9 @@ options:
       - x64
       - x86
   - name: Computer
-    description: Specifies the remote system to connect to.
-    required: true
-    value: '.'
+    description: Remote system to connect to. Leave empty for the local machine.
+    required: false
+    value: ''
 bof:
   x86: bof/situational_awareness/enum_filter_driver/enum_filter_driver.x86.o
   x64: bof/situational_awareness/enum_filter_driver/enum_filter_driver.x64.o
