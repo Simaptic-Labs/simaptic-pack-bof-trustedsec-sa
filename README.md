@@ -1,4 +1,4 @@
-# empire-pack-bof-trustedsec-sa
+# simaptic-pack-bof-trustedsec-sa
 
 TrustedSec situational awareness BOFs
 
