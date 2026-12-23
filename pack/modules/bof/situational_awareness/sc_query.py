@@ -28,7 +28,7 @@ class Module:
         output = context.main_menu.modulesv2.format_bof_output(
             bof_data,
             hex_data,
-            context.agent_language,
+            context.beacon_language,
             context.obfuscate,
             context.module.bof.entry_point or "go",
         )
