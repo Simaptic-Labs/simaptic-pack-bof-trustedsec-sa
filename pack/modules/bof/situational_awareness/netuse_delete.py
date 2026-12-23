@@ -1,9 +1,9 @@
 import base64
 
-from empire.server.core.exceptions import ModuleValidationException
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
-from empire.server.utils.bof_packer import process_arguments
+from simaptic.server.core.exceptions import ModuleValidationException
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
+from simaptic.server.utils.bof_packer import process_arguments
 
 
 def _flag(value) -> int:
@@ -40,7 +40,7 @@ class Module:
         output = context.main_menu.modulesv2.format_bof_output(
             bof_data,
             hex_data,
-            context.agent_language,
+            context.beacon_language,
             context.obfuscate,
             context.module.bof.entry_point or "go",
         )
